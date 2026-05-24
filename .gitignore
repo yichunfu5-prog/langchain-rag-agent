@@ -1,0 +1,30 @@
+# ===== 敏感信息 =====
+.env
+
+# ===== Python 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== Python 编译产物 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# ===== IDE 配置 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== 运行时生成数据 =====
+rag/chroma_db/
+rag/chat_history/
+rag/md5.text
+
+# ===== 操作系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
